@@ -6,11 +6,11 @@ These components are separate programs and retain their respective licenses. The
 
 ## 1. yt-dlp
 
-- Version: 2026.10.26
+- Version: 2026.11.23
 - Project: https://github.com/yt-dlp/yt-dlp
 - License: GPL version 3 or later applies to the standalone PyInstaller Windows executable.
-- Third-party license information: https://github.com/yt-dlp/yt-dlp/blob/2026.10.26/THIRD_PARTY_LICENSES.txt
-- Official release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.10.26
+- Third-party license information: https://github.com/yt-dlp/yt-dlp/blob/2026.11.23/THIRD_PARTY_LICENSES.txt
+- Official release: https://github.com/yt-dlp/yt-dlp/releases/tag/2026.11.23
 
 The executable contains components under additional licenses. Refer to the upstream third-party license document for details.
 
